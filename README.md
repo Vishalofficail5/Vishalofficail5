@@ -1,15 +1,19 @@
-# 💫 About Me:
-AI & DS student exploring Python,Machine Learning, Computer Vision, and Open Source. <br>I love building practical projects and learning new technologies.
+# Vishal
 
+Third Year B.Tech AI & Ds
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/vishal05official/) 
+**Currently Working on**
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+- Weather App: Fetches and displays weather forecasts, built with JavaScript and a weather API.
+- GitHub Practice Tracker: Platform to Practice Real GitHub Commands.
+- Codeforces Dashboard: Pulls and displays Codeforces rating and problem-solving stats.
 
+**Projects I've Built**
+
+- [Roadscapes VLM Comparison](https://github.com/Vishalofficail5/Roadscapes-VLM-Comparison): benchmarked Phi-3, Qwen2-VL, LLaVA, and PaliGemma on road scene QA under day and night conditions. Qwen2-VL led at 49.33% accuracy.
+- [V-OS Portfolio](https://v-os-portfolio-one.vercel.app/): a Windows 98/95-inspired desktop simulation in the browser — boot sequence, MS-DOS terminal, music player, draggable windows, and an embedded 3D car racing game built in Three.js with 12 unlockable cars and a garage/upgrades system.
+- Portfolio (React): a glassmorphism portfolio site built with React, Vite, Tailwind, and Framer Motion.
 
 ---
-[![](https://komarev.com/ghpvc/?username=Vishal&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[my website](https://v-os-portfolio-one.vercel.app/) | [vishal05.official@gmail.com](mailto:vishal05.official@gmail.com)
