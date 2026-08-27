@@ -5,8 +5,6 @@ Third Year B.Tech AI & Ds
 **Currently Working on**
 
 - Weather App: Fetches and displays weather forecasts, built with JavaScript and a weather API.
-- GitHub Practice Tracker: Platform to Practice Real GitHub Commands.
-- Codeforces Dashboard: Pulls and displays Codeforces rating and problem-solving stats.
 
 **Projects I've Built**
 
