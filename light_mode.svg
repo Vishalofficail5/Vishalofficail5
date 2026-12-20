@@ -1,14 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="985" height="550" viewBox="0 0 985 550" font-family="Consolas, 'Courier New', monospace">
 <style>.key{fill:#953800}.val{fill:#0a3069}.cc{fill:#c2cfde}.fg{fill:#24292f}.add{fill:#1a7f37}.dele{fill:#cf222e}text{white-space:pre}</style>
-<rect width="985" height="550" rx="15" fill="#f6f8fa"/>
-<text x="20" y="243" class="fg" font-size="12" xml:space="preserve">
-<tspan x="20" dy="0">██████╗ ██████╗  ██████╗ </tspan>
-<tspan x="20" dy="14">██╔══██╗██╔══██╗██╔═══██╗</tspan>
-<tspan x="20" dy="14">██████╔╝██████╔╝██║   ██║</tspan>
-<tspan x="20" dy="14">██╔═══╝ ██╔══██╗██║   ██║</tspan>
-<tspan x="20" dy="14">██║     ██║  ██║╚██████╔╝</tspan>
-<tspan x="20" dy="14">╚═╝     ╚═╝  ╚═╝ ╚═════╝ </tspan>
+<text x="20" y="220" class="fg" font-size="22" xml:space="preserve">
+<tspan x="20" dy="0"> ____  ____   ___  </tspan>
+<tspan x="20" dy="26">|  _ \|  _ \ / _ \ </tspan>
+<tspan x="20" dy="26">| |_) | |_) | | | |</tspan>
+<tspan x="20" dy="26">|  __/|  _ &lt;| |_| |</tspan>
+<tspan x="20" dy="26">|_|   |_| \_\\___/ </tspan>
 </text>
 <text x="390" y="35" font-size="15" xml:space="preserve"><tspan class="key">vishal@pro</tspan><tspan class="fg"> </tspan><tspan class="cc">-----------------------------------------------</tspan></text>
 <text x="390" y="55" font-size="15" xml:space="preserve"><tspan class="key">OS</tspan><tspan class="fg">:</tspan><tspan class="cc"> ........................... </tspan><tspan class="val">Windows, Linux (dual-boot)</tspan></text>
@@ -27,8 +25,8 @@
 <text x="390" y="395" font-size="15" xml:space="preserve"><tspan class="fg">- GitHub Stats </tspan><tspan class="cc">-------------------------------------------</tspan></text>
 <text x="390" y="415" font-size="15" xml:space="preserve"><tspan class="key">Repos</tspan><tspan class="fg">:</tspan><tspan class="cc"> ................................................ </tspan><tspan class="val">11</tspan></text>
 <text x="390" y="435" font-size="15" xml:space="preserve"><tspan class="key">Stars</tspan><tspan class="fg">:</tspan><tspan class="cc"> ................................................. </tspan><tspan class="val">2</tspan></text>
-<text x="390" y="455" font-size="15" xml:space="preserve"><tspan class="key">Commits</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............................................. </tspan><tspan class="val">147</tspan></text>
+<text x="390" y="455" font-size="15" xml:space="preserve"><tspan class="key">Commits</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............................................. </tspan><tspan class="val">148</tspan></text>
 <text x="390" y="475" font-size="15" xml:space="preserve"><tspan class="key">Followers</tspan><tspan class="fg">:</tspan><tspan class="cc"> ............................................. </tspan><tspan class="val">2</tspan></text>
 <text x="390" y="495" font-size="15" xml:space="preserve"><tspan class="key">Contributed to</tspan><tspan class="fg">:</tspan><tspan class="cc"> ........................................ </tspan><tspan class="val">1</tspan></text>
-<text x="390" y="515" font-size="15" xml:space="preserve"><tspan class="key">Lines of Code on GitHub</tspan><tspan class="fg">:</tspan><tspan class="cc"> .... </tspan><tspan class="val">33,268</tspan><tspan class="fg"> ( </tspan><tspan class="add">42,991++</tspan><tspan class="fg">, </tspan><tspan class="dele">9,723--</tspan><tspan class="fg"> )</tspan></text>
+<text x="390" y="515" font-size="15" xml:space="preserve"><tspan class="key">Lines of Code on GitHub</tspan><tspan class="fg">:</tspan><tspan class="cc"> .... </tspan><tspan class="val">33,267</tspan><tspan class="fg"> ( </tspan><tspan class="add">43,003++</tspan><tspan class="fg">, </tspan><tspan class="dele">9,736--</tspan><tspan class="fg"> )</tspan></text>
 </svg>
