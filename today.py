@@ -18,14 +18,6 @@ W = 58          # info column width in characters
 RX = 430        # info column x
 FS, LH = 15, 20 # info font size / line height
 
-DEFAULT_ASCII = r"""
- ____  ____   ___  
-|  _ \|  _ \ / _ \ 
-| |_) | |_) | | | |
-|  __/|  _ <| |_| |
-|_|   |_| \_\\___/ 
-"""
-
 THEMES = {
     "dark":  dict(bg="#161b22", fg="#c9d1d9", key="#ffa657", val="#a5d6ff", cc="#616e7f", add="#3fb950", dele="#f85149"),
     "light": dict(bg="#f6f8fa", fg="#24292f", key="#953800", val="#0a3069", cc="#c2cfde", add="#1a7f37", dele="#cf222e"),
@@ -146,11 +138,13 @@ def tspans(parts):
 
 def render(theme, s):
     c = THEMES[theme]
-    art, afs, alh = DEFAULT_ASCII, 22, 26
+    art, afs, alh = None, 7, 7.4
     for fn in (f"ascii_{theme}.txt", "ascii.txt"):
         if os.path.exists(fn):
-            art, afs, alh = open(fn, encoding="utf-8").read(), 7, 7.4
+            art = open(fn, encoding="utf-8").read()
             break
+    if art is None:
+        raise SystemExit(f"ascii_{theme}.txt not found in {os.getcwd()} - upload it next to today.py")
     art_lines = art.strip("\n").split("\n")
     r = rows(s)
     height = 50 + LH * len(r)
@@ -160,7 +154,7 @@ def render(theme, s):
            ]
     # left column: ASCII art
     ay = (height - alh * len(art_lines)) / 2 + alh
-    ax = 12 if afs < 10 else 20
+    ax = 12
     out.append(f'<text x="{ax}" y="{ay:.1f}" class="fg" font-size="{afs}" font-weight="bold" xml:space="preserve">')
     for i, l in enumerate(art_lines):
         out.append(f'<tspan x="{ax}" dy="{0 if i == 0 else alh}">{esc(l)}</tspan>')
