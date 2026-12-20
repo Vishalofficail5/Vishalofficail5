@@ -15,7 +15,7 @@ BIRTHDAY = dt.date(2004, 1, 1)  # EDIT ME: feeds the "Uptime" line
 TOKEN = os.environ.get("ACCESS_TOKEN", "")
 
 W = 58          # info column width in characters
-RX = 390        # info column x
+RX = 430        # info column x
 FS, LH = 15, 20 # info font size / line height
 
 DEFAULT_ASCII = r"""
@@ -147,8 +147,10 @@ def tspans(parts):
 def render(theme, s):
     c = THEMES[theme]
     art, afs, alh = DEFAULT_ASCII, 22, 26
-    if os.path.exists("ascii.txt"):
-        art, afs, alh = open("ascii.txt", encoding="utf-8").read(), 12, 14
+    for fn in (f"ascii_{theme}.txt", "ascii.txt"):
+        if os.path.exists(fn):
+            art, afs, alh = open(fn, encoding="utf-8").read(), 7, 7.4
+            break
     art_lines = art.strip("\n").split("\n")
     r = rows(s)
     height = 50 + LH * len(r)
@@ -156,11 +158,12 @@ def render(theme, s):
            f'<svg xmlns="http://www.w3.org/2000/svg" width="985" height="{height}" viewBox="0 0 985 {height}" font-family="Consolas, \'Courier New\', monospace">',
            f'<style>.key{{fill:{c["key"]}}}.val{{fill:{c["val"]}}}.cc{{fill:{c["cc"]}}}.fg{{fill:{c["fg"]}}}.add{{fill:{c["add"]}}}.dele{{fill:{c["dele"]}}}text{{white-space:pre}}</style>',
            ]
-    # ascii column
-    ay = (height - alh * len(art_lines)) / 2 + 10
-    out.append(f'<text x="20" y="{ay:.0f}" class="fg" font-size="{afs}" xml:space="preserve">')
+    # left column: ASCII art
+    ay = (height - alh * len(art_lines)) / 2 + alh
+    ax = 12 if afs < 10 else 20
+    out.append(f'<text x="{ax}" y="{ay:.1f}" class="fg" font-size="{afs}" font-weight="bold" xml:space="preserve">')
     for i, l in enumerate(art_lines):
-        out.append(f'<tspan x="20" dy="{0 if i == 0 else alh}">{esc(l)}</tspan>')
+        out.append(f'<tspan x="{ax}" dy="{0 if i == 0 else alh}">{esc(l)}</tspan>')
     out.append("</text>")
     # info column
     y = 35
