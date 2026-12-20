@@ -18,13 +18,13 @@ W = 58          # info column width in characters
 RX = 390        # info column x
 FS, LH = 15, 20 # info font size / line height
 
-DEFAULT_ASCII = """\
-██████╗ ██████╗  ██████╗ 
-██╔══██╗██╔══██╗██╔═══██╗
-██████╔╝██████╔╝██║   ██║
-██╔═══╝ ██╔══██╗██║   ██║
-██║     ██║  ██║╚██████╔╝
-╚═╝     ╚═╝  ╚═╝ ╚═════╝ """
+DEFAULT_ASCII = r"""
+ ____  ____   ___  
+|  _ \|  _ \ / _ \ 
+| |_) | |_) | | | |
+|  __/|  _ <| |_| |
+|_|   |_| \_\\___/ 
+"""
 
 THEMES = {
     "dark":  dict(bg="#161b22", fg="#c9d1d9", key="#ffa657", val="#a5d6ff", cc="#616e7f", add="#3fb950", dele="#f85149"),
@@ -146,20 +146,19 @@ def tspans(parts):
 
 def render(theme, s):
     c = THEMES[theme]
-    art = DEFAULT_ASCII
+    art, afs, alh = DEFAULT_ASCII, 22, 26
     if os.path.exists("ascii.txt"):
-        art = open("ascii.txt", encoding="utf-8").read()
-    art_lines = art.rstrip("\n").split("\n")
+        art, afs, alh = open("ascii.txt", encoding="utf-8").read(), 12, 14
+    art_lines = art.strip("\n").split("\n")
     r = rows(s)
     height = 50 + LH * len(r)
     out = [f'<?xml version="1.0" encoding="UTF-8"?>',
            f'<svg xmlns="http://www.w3.org/2000/svg" width="985" height="{height}" viewBox="0 0 985 {height}" font-family="Consolas, \'Courier New\', monospace">',
            f'<style>.key{{fill:{c["key"]}}}.val{{fill:{c["val"]}}}.cc{{fill:{c["cc"]}}}.fg{{fill:{c["fg"]}}}.add{{fill:{c["add"]}}}.dele{{fill:{c["dele"]}}}text{{white-space:pre}}</style>',
-           f'<rect width="985" height="{height}" rx="15" fill="{c["bg"]}"/>']
+           ]
     # ascii column
-    alh = 14
     ay = (height - alh * len(art_lines)) / 2 + 10
-    out.append(f'<text x="20" y="{ay:.0f}" class="fg" font-size="12" xml:space="preserve">')
+    out.append(f'<text x="20" y="{ay:.0f}" class="fg" font-size="{afs}" xml:space="preserve">')
     for i, l in enumerate(art_lines):
         out.append(f'<tspan x="20" dy="{0 if i == 0 else alh}">{esc(l)}</tspan>')
     out.append("</text>")
