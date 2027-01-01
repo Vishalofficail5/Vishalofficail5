@@ -3,9 +3,9 @@ from today import fetch_stats
 
 def render(stats):
     digits = Image.open('digits.png')
-    result = Image.new('RGB', (1100, 76), '#070b16')
+    result = Image.new('RGB', (1100, 76), '#0d1117')
     result.paste(digits.crop((0,0,300,58)), (0,9))
-    x = 300
+    x = 250
     for key, suffix, color in [('net','', '#84caff'), ('add','++','#65df99'), ('dele','--','#ff806e')]:
         value = stats[key]
         if value == '--':
@@ -16,7 +16,7 @@ def render(stats):
             result.paste(color,(x,19,x+13,54),mask)
             x += 13
         x += 28
-    result.save('lines.png')
+    result.save('assets/lines.png')
 
 if __name__ == '__main__':
     render(fetch_stats())
