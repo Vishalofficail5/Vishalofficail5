@@ -74,6 +74,7 @@ def fetch_stats():
             if r.status_code == 202:
                 time.sleep(3)
                 continue
+            r.raise_for_status()
             if r.status_code == 200:
                 for entry in r.json() or []:
                     if (entry.get("author") or {}).get("login", "").lower() == USER.lower():
@@ -81,6 +82,8 @@ def fetch_stats():
                             add += w["a"]
                             dele += w["d"]
             break
+        else:
+            raise RuntimeError("Contributor statistics still pending")
 
     f = lambda n: f"{n:,}"
     return dict(repos=f(u["repositories"]["totalCount"]), stars=f(stars), commits=f(commits),
